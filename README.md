@@ -49,7 +49,14 @@
 ![Trophies](https://github-profile-trophy.vercel.app/?username=arjunm0333&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15)
 
 ---
+## 🗺️ Learning Path
 
+- [x] **LangChain** — building blocks for LLM-powered apps
+- [x] **LangGraph** — stateful, multi-agent orchestration
+- [ ] **RAG (Retrieval-Augmented Generation)** — grounding LLMs with external knowledge
+- [ ] **Generative AI** — deeper dive into generative models beyond LLM tooling
+
+![Progress](https://img.shields.io/badge/Progress-2%2F4%20Completed-6366F1?style=for-the-badge)
 ## 🚀 Featured Projects
 
 ### 🔬 Hyperspectral Face Identification (Final Year Project)
