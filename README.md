@@ -60,6 +60,22 @@
 | 🌈 PSO/GA/GWO Band Optimization <br> 🧠 3D-CNN + Spectral-Spatial CNN <br> 🔍 SHAP, Grad-CAM++, LIME for XAI <br> ⚡ Edge Deployment on Raspberry Pi 4 <br> 📊 Real-time inference pipeline | `Python` `TensorFlow` `PyTorch` `OpenCV` `SHAP` `Raspberry Pi` |
 
 ---
+---
+
+# 📚 Research Publications
+
+## 📄 A Rule-Based Optimization Framework for Effective Load Scheduling in Smart Homes
+
+**Conference:** 3rd International Conference on Business Intelligence and Data Analytics (ICBIDA 2026)
+
+**Status:** ✅ Accepted & Presented
+
+**Organized by:** RV Institute of Management (RVIM), Bangalore, India
+
+### 📝 Abstract
+Developed a rule-based optimization framework for efficient load scheduling in smart homes to minimize electricity costs while maintaining user comfort. The framework intelligently schedules household appliances based on electricity pricing, appliance priority, and operational constraints, demonstrating the potential of intelligent energy management systems for smart grids.
+
+**Keywords:** `Smart Home` `Load Scheduling` `Rule-Based Optimization` `Energy Management` `Demand Response` `Smart Grid`
 
 ## 📫 Let's Connect!
 
