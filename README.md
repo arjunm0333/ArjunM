@@ -49,7 +49,7 @@
 ![Trophies](https://github-profile-trophy.vercel.app/?username=arjunm0333&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15)
 
 ---
-## 🗺️ Learning Path
+## 🗺️ Learning Process
 
 - [x] **LangChain** — building blocks for LLM-powered apps
 - [x] **LangGraph** — stateful, multi-agent orchestration
@@ -57,18 +57,6 @@
 - [ ] **Generative AI** — deeper dive into generative models beyond LLM tooling
 
 ![Progress](https://img.shields.io/badge/Progress-2%2F4%20Completed-6366F1?style=for-the-badge)
-## 🚀 Featured Projects
-
-### 🔬 Hyperspectral Face Identification (Final Year Project)
-**Real-Time Face ID Using Spectral-Spatial Feature Fusion + XAI**
-
-| **Key Features** | **Stack** |
-|---|---|
-| 🌈 PSO/GA/GWO Band Optimization <br> 🧠 3D-CNN + Spectral-Spatial CNN <br> 🔍 SHAP, Grad-CAM++, LIME for XAI <br> ⚡ Edge Deployment on Raspberry Pi 4 <br> 📊 Real-time inference pipeline | `Python` `TensorFlow` `PyTorch` `OpenCV` `SHAP` `Raspberry Pi` |
-
----
----
-
 # 📚 Research Publications
 
 ## 📄 A Rule-Based Optimization Framework for Effective Load Scheduling in Smart Homes
