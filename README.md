@@ -81,29 +81,49 @@ Developed a rule-based optimization framework for efficient load scheduling in s
 📍 **Location:** Coimbatore, Tamil Nadu, India
 
 ---
-## 💼 Internship Experience
+💼 Internship Experience
 
-### 🚗 Hyundai Motor India Limited — Sriperumbudur
-**May 20, 2026 – June 4, 2026**
+<table>
+<tr>
+<td width="33%" valign="top">
+🚗 Hyundai Motor India Ltd.
 
-- 🏭 Gained hands-on exposure to engine and transmission assembly processes, understanding manufacturing flow and quality standards.
-- 🤖 Developed a real-time system to monitor worker compliance with Personal Protective Equipment (PPE) in manufacturing environments.
+Sriperumbudur
+May 20 – Jun 4, 2026
 
----
 
-### 🔧 Roots Industries Pvt Ltd — Coimbatore
-**Nov 25, 2024 – Dec 4, 2024**
+Developed a real-time PPE compliance monitoring system for the manufacturing floor
+Gained exposure to engine & transmission assembly, quality standards
 
-- ⚙️ Gained hands-on experience in manufacturing and functioning of automobile components including horns, sensors, and electrical systems.
-- 🔌 Worked with engineers on design and testing of automotive electrical systems, understanding integration and industry practices.
 
----
+</td>
+<td width="33%" valign="top">
+🔧 Roots Industries Pvt Ltd.
 
-### ☀️ Orb Energy Pvt Ltd — Bangalore
-**May 4, 2024 – May 16, 2024**
+Coimbatore
+Nov 25 – Dec 4, 2024
 
-- 🌞 Gained exposure to solar energy systems including installation, maintenance, and performance monitoring.
-- 🔋 Learned grid-tied and off-grid solar systems, energy storage, and inverter applications.
+
+Collaborated on design & testing of automotive electrical systems
+Hands-on experience with horns, sensors, and vehicle electricals
+
+
+</td>
+<td width="33%" valign="top">
+☀️ Orb Energy Pvt Ltd.
+
+Bangalore
+May 4 – May 16, 2024
+
+
+Exposure to solar installation, maintenance & performance monitoring
+Learned grid-tied/off-grid systems, storage, and inverters
+
+
+</td>
+</tr>
+</table>
+<br/>
 ## 🎯 2026 Goals
 
 - [ ] Complete Final Year Hyperspectral Face Identification Project
